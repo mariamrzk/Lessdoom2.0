@@ -1,1 +1,130 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LessDoom 2.0</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #090909;
+  color: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+header {
+  padding: 24px 20px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+h1 {
+  font-size: 27px;
+  margin: 0;
+  letter-spacing: -1px;
+}
+.search {
+  margin: 15px 20px;
+  padding: 13px;
+  border-radius: 12px;
+  background: #202020;
+  color: #888;
+}
+h2 {
+  font-size: 17px;
+  margin: 25px 20px 12px;
+}
+.chat {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  gap: 13px;
+  border-bottom: 1px solid #202020;
+}
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #303030;
+  display: grid;
+  place-items: center;
+  font-size: 19px;
+}
+.details {
+  flex: 1;
+  min-width: 0;
+}
+.name {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+.message {
+  color: #888;
+  font-size: 13px;
+}
+.time {
+  color: #777;
+  font-size: 11px;
+}
+nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #111;
+  border-top: 1px solid #292929;
+  display: flex;
+  justify-content: space-around;
+  padding: 18px;
+  font-size: 21px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>LessDoom</h1>
+<span>⚙</span>
+</header>
+
+<div class="search">⌕ &nbsp; Search conversations</div>
+
+<h2>Messages</h2>
+
+<div class="chat">
+<div class="avatar">A</div>
+<div class="details">
+<div class="name">Alex</div>
+<div class="message">See you tomorrow!</div>
+</div>
+<div class="time">12:42</div>
+</div>
+
+<div class="chat">
+<div class="avatar">F</div>
+<div class="details">
+<div class="name">Friends group</div>
+<div class="message">Maria: Hahaha 😂</div>
+</div>
+<div class="time">12:30</div>
+</div>
+
+<div class="chat">
+<div class="avatar">S</div>
+<div class="details">
+<div class="name">Sofia</div>
+<div class="message">Sent you a photo</div>
+</div>
+<div class="time">11:58</div>
+</div>
+
+<nav>
+<span>✉</span>
+<span>◎</span>
+<span>⚙</span>
+</nav>
+</body>
+</html>
+
